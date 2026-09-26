@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>아브락사스 도움말</title>
+<meta name="description" content="아브락사스를 쓰며 자주 묻는 것들: 금 내기, 알이 열리는 때, 둥지와 서랍, 백업, 위젯, 알림.">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #F4F4F4;
+  --surface: #FFFFFF;
+  --text: #181818;
+  --text-2: #545454;
+  --line: #E3E3E3;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0E0E0E;
+    --surface: #181818;
+    --text: #FAFAFA;
+    --text-2: #A1A1A1;
+    --line: #2A2A2A;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Pretendard, -apple-system, sans-serif;
+  font-size: 17px;
+  line-height: 1.75;
+  letter-spacing: -0.005em;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+}
+main { max-width: 680px; margin: 0 auto; padding: 56px 20px 40px; }
+.app { margin: 0 0 6px; font-size: 15px; font-weight: 600; color: var(--text-2); }
+h1 { margin: 0 0 12px; font-size: 30px; line-height: 1.3; font-weight: 700; letter-spacing: -0.02em; }
+h2 { margin: 52px 0 14px; font-size: 21px; line-height: 1.4; font-weight: 700; letter-spacing: -0.015em; }
+h3 { margin: 34px 0 8px; font-size: 17px; line-height: 1.5; font-weight: 700; }
+p, ul, ol { margin: 0 0 16px; }
+ul, ol { padding-left: 1.25em; }
+li { margin: 6px 0; padding-left: 2px; }
+li::marker { color: var(--text-2); }
+a { color: inherit; text-decoration: underline; text-decoration-color: var(--text-2); text-underline-offset: 3px; }
+.meta { color: var(--text-2); font-size: 15px; }
+.lead { font-size: 18px; }
+.card {
+  background: var(--surface);
+  border-radius: 18px;
+  padding: 18px 22px 4px;
+  margin: 0 0 16px;
+}
+.card h2 { margin-top: 4px; font-size: 17px; }
+.toc { background: var(--surface); border-radius: 18px; padding: 16px 22px; margin: 28px 0 0; }
+.toc p { margin: 0 0 6px; font-size: 15px; font-weight: 600; color: var(--text-2); }
+.toc ul { list-style: none; padding: 0; margin: 0; }
+.toc li { margin: 4px 0; padding: 0; }
+.toc a { text-decoration: none; }
+.toc a:hover { text-decoration: underline; }
+footer {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+  border-top: 1px solid var(--line);
+  color: var(--text-2);
+  font-size: 14px;
+}
+footer nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-bottom: 8px; }
+footer p { margin: 0; }
+@media (max-width: 480px) {
+  main { padding-top: 40px; }
+  h1 { font-size: 26px; }
+  h2 { margin-top: 44px; font-size: 20px; }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="app">아브락사스</p>
+<h1>도움말</h1>
+</header>
+<p class="lead">아브락사스는 마감 없는 목표마다 알을 하나씩 만들고, 한 걸음 나아간 날 그 알을 길게 눌러 금을 내는 앱이에요. 자주 묻는 것들을 모았어요.</p>
+<nav class="toc" aria-label="목차">
+<p>목차</p>
+<ul>
+<li><a href="#s1">금 내기</a></li>
+<li><a href="#s2">숫자와 알이 열리는 때</a></li>
+<li><a href="#s3">둥지와 서랍</a></li>
+<li><a href="#s4">내려놓기와 지우기</a></li>
+<li><a href="#s5">백업과 내보내기</a></li>
+<li><a href="#s6">위젯과 바로가기</a></li>
+<li><a href="#s7">알림</a></li>
+<li><a href="#s8">그 밖에</a></li>
+<li><a href="#s9">문의</a></li>
+</ul>
+</nav>
+<h2 id="s1">금 내기</h2>
+<h3>왜 금은 하루에 한 번만 낼 수 있나요?</h3>
+<p>줄탁동시라는 말이 있어요. 병아리는 안에서, 어미는 밖에서 같은 자리를 쪼아야 껍질이 열려요. 병아리가 쪼지 않을 때 밖에서만 쪼면 오히려 병아리가 다쳐요.</p>
+<p>아브락사스에서 안에서 쪼는 건 삶에서 실제로 나아간 걸음이고, 알을 길게 누르는 건 거기에 보내는 답이에요. 그래서 한 알에는 하루에 금 하나면 충분해요.</p>
+<p>이미 금이 간 알을 다시 길게 누르면 "오늘은 이미 금이 갔어요"라는 말과 함께 안에서 가볍게 두 번 두드리고, 오늘 낸 금이 잠깐 또렷해져요. 새 금은 생기지 않고, 나무라는 말도 없어요. 하루 한 번은 알마다 따로라서, 둥지의 다른 알에는 그날 따로 금을 낼 수 있어요.</p>
+<h3>하루는 언제 바뀌나요?</h3>
+<p>새벽 4시에 바뀌어요. 자정을 넘긴 늦은 밤에 낸 금도 그날의 금이 돼요. iPhone의 시계와 시간대를 따르고, 여행으로 시간대가 바뀌면 그곳의 시계를 따라가요.</p>
+<h3>금을 잘못 냈어요.</h3>
+<p>금이 간 직후 알 아래 "금이 갔어요" 옆에 "되돌리기"가 잠깐 보여요. 누르면 방금 낸 금이 사라지고, 그날 다시 금을 낼 수 있어요. 마지막 금은 곧 알이 열리기 때문에 되돌릴 수 없어요.</p>
+<h3>누르는 시간이 길게 느껴져요.</h3>
+<p>설정의 "알을 누를 때"에서 "짧게 누르기"를 켜면 잠깐만 눌러도 금이 가요. 진동과 소리도 여기서 따로 끌 수 있어요.</p>
+<h2 id="s2">숫자와 알이 열리는 때</h2>
+<h3>왜 숫자가 없나요?</h3>
+<p>며칠째인지, 몇 퍼센트인지 세기 시작하면 쉬어 간 날이 실패처럼 보여요. 마감 없는 목표는 오래 가야 하는데, 쉬어 간 날을 탓하는 앱은 오래 곁에 두기 어려워요.</p>
+<p>그래서 아브락사스는 숫자를 보여 주지 않아요. 얼마나 왔는지는 껍질의 금으로만 보여요. 오래 들여다보지 않은 알도 빛이 바래지 않고, 쉬어 간 날은 어디에도 남지 않아요.</p>
+<h3>알은 언제 열리나요?</h3>
+<p>금이 충분히 모이면, 마지막 금 뒤에 알이 스스로 세 번 두드리고 안에서부터 열려요. 열리는 순간은 누르지 않아요.</p>
+<p>열리기까지 필요한 금의 수도 보여 주지 않아요. 대신 크기가 말해 줘요. 메추리알은 짧은 이야기, 달걀은 한 계절쯤, 거위알은 긴 여정이에요. 큰 알일수록 더 많은 금이 모여야 열려요.</p>
+<p>열린 뒤에는 "무엇이 나왔나요?"에 한 줄을 남길 수 있어요. 비워 두어도 괜찮아요. 열린 껍질은 아브락사스에 놓이고, "같은 자리에 다음 알 만들기"로 이어서 다음 알을 만들 수 있어요.</p>
+<h2 id="s3">둥지와 서랍</h2>
+<h3>둥지에 알이 세 개까지만 놓여요.</h3>
+<p>둥지에는 알을 세 개까지 둘 수 있어요. 더 만든 알은 서랍에서 기다리고, 서랍의 알에는 금을 낼 수 없어요.</p>
+<ul>
+<li>둥지의 알을 서랍으로: 둥지에서 알을 눌러 알 화면을 열고, 더 보기(…)에서 "서랍으로 옮기기"를 골라요.</li>
+<li>서랍의 알을 둥지로: 둥지 아래 "서랍"을 열고 알을 왼쪽으로 밀거나, 알을 눌러 "둥지로 옮기기"를 골라요. 둥지에 자리가 있을 때만 옮길 수 있어요.</li>
+</ul>
+<h3>알 색을 바꾸고 싶어요.</h3>
+<p>알 화면의 더 보기(…)에서 "알 색"을 고르면 돼요. 흰색, 모래, 살구, 산호, 분홍, 라벤더, 하늘, 민트, 쑥, 먹 가운데 고를 수 있어요. 색은 둥지와 서랍에 있는 알만 바꿀 수 있어요.</p>
+<h2 id="s4">내려놓기와 지우기</h2>
+<h3>알을 그만두거나 지우고 싶어요.</h3>
+<ul>
+<li>내려놓기: 끝까지 가지 않아도 괜찮을 때 써요. 알 화면의 더 보기(…)에서 "내려놓기"를 골라요. 알은 아브락사스의 "내려놓은 알"로 가고, 그동안 낸 금은 그대로 남아요.</li>
+<li>알 지우기: 같은 메뉴의 "알 지우기"를 골라요. 알과 금 기록이 모두 지워지고, 되돌릴 수 없어요.</li>
+<li>아브락사스에 있는 알은 왼쪽으로 밀어 "지우기"를 누르거나, 껍질 화면의 더 보기(…)에서 지울 수 있어요.</li>
+<li>모든 기록을 한꺼번에 지우려면 앱을 삭제하면 돼요.</li>
+</ul>
+<h2 id="s5">백업과 내보내기</h2>
+<h3>기록을 백업하거나 새 iPhone으로 옮기고 싶어요.</h3>
+<p>아브락사스는 기록을 서버에 올리지 않아요. iPhone 전체를 백업하고 복원하면 함께 옮겨질 수 있지만, 가장 확실한 방법은 백업 파일이에요.</p>
+<ol>
+<li>설정의 "기록"에서 "백업 내보내기"를 눌러 JSON 파일 하나를 만들고, 파일 앱처럼 안전한 곳에 보관해요.</li>
+<li>새 iPhone에서 설정의 "기록"에 있는 "백업 가져오기"로 그 파일을 골라요.</li>
+</ol>
+<p>가져오면 지금 기록이 백업의 내용으로 바뀌어요. 바꾸기 전에 한 번 더 물어보지만, 바꾼 뒤에는 되돌릴 수 없어요. 백업 파일이 없으면 기록을 대신 찾아 드릴 수 없어요.</p>
+<p>백업 파일에는 알과 금 기록만 들어가요. 진동, 소리, 알림 같은 설정은 새 iPhone에서 다시 골라 주세요.</p>
+<h3>기록을 읽기 좋은 글로 남기고 싶어요.</h3>
+<p>설정의 "Markdown으로 내보내기"로 모든 기록을 문서 파일 하나로 받을 수 있어요. 이 파일은 읽기용이라 다시 가져올 수는 없어요.</p>
+<h2 id="s6">위젯과 바로가기</h2>
+<h3>위젯은 어떻게 쓰나요?</h3>
+<p>홈 화면의 빈 곳을 길게 누르고 "편집"에서 "위젯 추가"를 고른 뒤 "아브락사스"를 찾아요.</p>
+<ul>
+<li>알 (작은 크기): 알 하나와 그 금을 보여 줘요. 위젯을 길게 눌러 "위젯 편집"에서 어떤 알을 보여 줄지 골라요. 고르지 않으면 둥지의 첫 알을 보여 줘요. 누르면 그 알로 바로 가요.</li>
+<li>둥지 (중간 크기): 둥지의 알과 다음 한 걸음을 보여 줘요.</li>
+<li>잠금 화면: 알 위젯을 원형, 사각형, 한 줄 모양으로 둘 수 있어요.</li>
+</ul>
+<p>위젯은 알을 들여다보는 창이에요. 금은 앱 안에서만 낼 수 있어요.</p>
+<h3>제어 센터나 Siri로 열 수 있나요?</h3>
+<p>제어 센터에 "둥지 열기"를 더해 두면 앱을 바로 열 수 있어요. Siri에게 "아브락사스 둥지 열어 줘"라고 말하거나, 단축어 앱에서 "둥지 열기"와 "알 보기"를 쓸 수도 있어요.</p>
+<h2 id="s7">알림</h2>
+<h3>알림이 오나요?</h3>
+<p>처음에는 오지 않아요. 설정의 "한 주 돌아보기"에서 "매주 한 번 물어보기"를 켜고 요일과 시간을 고르면, 한 주에 한 번 "이번 주, 무언가 움직였나요?"라고 물어봐요. 앱이 보내는 알림은 이것 하나뿐이에요.</p>
+<p>켰는데도 오지 않는다면 iPhone 설정 앱에서 아브락사스 알림이 허용되어 있는지 확인해 주세요.</p>
+<h2 id="s8">그 밖에</h2>
+<h3>처음 안내를 다시 보고 싶어요.</h3>
+<p>설정의 "처음 안내 다시 보기"를 누르세요. 연습 알에 금을 내고, 알이 안에서부터 열리는 모습을 다시 볼 수 있어요.</p>
+<h3>기록이 어딘가로 전송되나요?</h3>
+<p>아니요. 모든 기록은 이 기기에만 있어요. 계정도, 서버도, 분석 도구도 없어요. 자세한 내용은 <a href="privacy.html">개인정보 처리방침</a>에 적어 두었어요.</p>
+<h2 id="s9">문의</h2>
+<p>궁금한 점이나 불편한 점은 <a href="mailto:pyospect@gmail.com">pyospect@gmail.com</a>으로 보내 주세요. iPhone 기종, iOS 버전, 앱 버전(설정 맨 아래)을 함께 적어 주시면 더 빨리 살펴볼 수 있어요.</p>
+</main>
+<footer>
+<nav aria-label="아브락사스 페이지">
+<a href="support.html">도움말</a>
+<a href="privacy.html">개인정보 처리방침</a>
+</nav>
+<p>© 2026 pyospect</p>
+</footer>
+</body>
+</html>
