@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abraxas help</title>
+<meta name="description" content="Common questions about Abraxas: making a crack, when an egg opens, the nest and the drawer, backups, widgets and notifications.">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #F4F4F4;
+  --surface: #FFFFFF;
+  --text: #181818;
+  --text-2: #545454;
+  --line: #E3E3E3;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0E0E0E;
+    --surface: #181818;
+    --text: #FAFAFA;
+    --text-2: #A1A1A1;
+    --line: #2A2A2A;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Pretendard, -apple-system, sans-serif;
+  font-size: 17px;
+  line-height: 1.75;
+  letter-spacing: -0.005em;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+}
+main { max-width: 680px; margin: 0 auto; padding: 56px 20px 40px; }
+.app { margin: 0 0 6px; font-size: 15px; font-weight: 600; color: var(--text-2); }
+h1 { margin: 0 0 12px; font-size: 30px; line-height: 1.3; font-weight: 700; letter-spacing: -0.02em; }
+h2 { margin: 52px 0 14px; font-size: 21px; line-height: 1.4; font-weight: 700; letter-spacing: -0.015em; }
+h3 { margin: 34px 0 8px; font-size: 17px; line-height: 1.5; font-weight: 700; }
+p, ul, ol { margin: 0 0 16px; }
+ul, ol { padding-left: 1.25em; }
+li { margin: 6px 0; padding-left: 2px; }
+li::marker { color: var(--text-2); }
+a { color: inherit; text-decoration: underline; text-decoration-color: var(--text-2); text-underline-offset: 3px; }
+.meta { color: var(--text-2); font-size: 15px; }
+.lead { font-size: 18px; }
+.card {
+  background: var(--surface);
+  border-radius: 18px;
+  padding: 18px 22px 4px;
+  margin: 0 0 16px;
+}
+.card h2 { margin-top: 4px; font-size: 17px; }
+.toc { background: var(--surface); border-radius: 18px; padding: 16px 22px; margin: 28px 0 0; }
+.toc p { margin: 0 0 6px; font-size: 15px; font-weight: 600; color: var(--text-2); }
+.toc ul { list-style: none; padding: 0; margin: 0; }
+.toc li { margin: 4px 0; padding: 0; }
+.toc a { text-decoration: none; }
+.toc a:hover { text-decoration: underline; }
+footer {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+  border-top: 1px solid var(--line);
+  color: var(--text-2);
+  font-size: 14px;
+}
+footer nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-bottom: 8px; }
+footer p { margin: 0; }
+@media (max-width: 480px) {
+  main { padding-top: 40px; }
+  h1 { font-size: 26px; }
+  h2 { margin-top: 44px; font-size: 20px; }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="app">Abraxas</p>
+<h1>Help</h1>
+</header>
+<p class="lead">Abraxas is an app where you make an egg for each goal that has no deadline, and on a day you move forward, you press and hold that egg to make a crack. Here are answers to common questions.</p>
+<nav class="toc" aria-label="Contents">
+<p>Contents</p>
+<ul>
+<li><a href="#s1">Making a crack</a></li>
+<li><a href="#s2">Numbers, and when an egg opens</a></li>
+<li><a href="#s3">The nest and the drawer</a></li>
+<li><a href="#s4">Setting down and deleting</a></li>
+<li><a href="#s5">Backup and export</a></li>
+<li><a href="#s6">Widgets and shortcuts</a></li>
+<li><a href="#s7">Notifications</a></li>
+<li><a href="#s8">Other questions</a></li>
+<li><a href="#s9">Contact</a></li>
+</ul>
+</nav>
+<h2 id="s1">Making a crack</h2>
+<h3>Why can I make only one crack a day?</h3>
+<p>There's an old Zen image, pecking together (啐啄同時): the chick pecks from inside and the hen pecks the same spot from outside, and only then does the shell open. If the hen pecks when the chick isn't pecking, she hurts the chick.</p>
+<p>In Abraxas, the peck from inside is a real step forward in your life, and holding the egg is your answer to it. That's why one crack a day is enough for an egg.</p>
+<p>If you hold an egg that already cracked today, you'll see "Already cracked today", feel two soft knocks from inside, and today's crack will show clearly for a moment. No new crack appears, and nothing scolds you. The once-a-day limit is per egg, so you can still crack the other eggs in your nest that day.</p>
+<h3>When does the day change?</h3>
+<p>At 4 a.m. A crack you make late at night, after midnight, still counts for that day. Abraxas follows your iPhone's clock and time zone, so if you travel to another time zone, it follows the local clock there.</p>
+<h3>I made a crack by mistake.</h3>
+<p>Right after a crack, "Undo" appears for a moment next to "It cracked" under the egg. Tap it and the crack you just made disappears, so you can crack again that day. The final crack can't be undone, because the egg opens right after it.</p>
+<h3>Holding the egg feels too long.</h3>
+<p>In Settings, under "When you hold the egg", turn on "Short hold" and a brief press is enough to make a crack. You can also turn off haptics and sound there, separately.</p>
+<h2 id="s2">Numbers, and when an egg opens</h2>
+<h3>Why are there no numbers?</h3>
+<p>Once you start counting days or percentages, the days you rest start to look like failures. Goals with no deadline take a long time, and an app that blames you for resting is hard to keep around for long.</p>
+<p>So Abraxas doesn't show numbers. How far you've come shows only as cracks on the shell. An egg you haven't looked at in a while never fades, and the days you rest leave no trace anywhere.</p>
+<h3>When does an egg open?</h3>
+<p>When enough cracks are in, the egg knocks three times by itself after the final crack and opens from inside. You don't press anything for the opening.</p>
+<p>The number of cracks an egg needs isn't shown either. The size tells you instead: a quail egg is a short story, a hen's egg is about a season, and a goose egg is a long journey. The bigger the egg, the more cracks it takes to open.</p>
+<p>After it opens, you can leave a line under "What came out?", or leave it empty. The opened shell rests in Abraxas, and with "Make the next egg here" you can go on to the next egg.</p>
+<h2 id="s3">The nest and the drawer</h2>
+<h3>The nest only holds three eggs.</h3>
+<p>You can keep up to three eggs in the nest. Any more wait in the drawer, and eggs in the drawer can't be cracked.</p>
+<ul>
+<li>From the nest to the drawer: tap an egg in the nest to open its screen, then choose "Move to the drawer" from More (…).</li>
+<li>From the drawer to the nest: open "Drawer" at the bottom of the nest and swipe an egg left, or tap the egg and choose "Move to the nest". You can move it only when the nest has room.</li>
+</ul>
+<h3>I'd like to change an egg's color.</h3>
+<p>Choose "Egg color" from More (…) on the egg's screen. You can pick white, sand, apricot, coral, pink, lavender, sky, mint, sage or ink. Only eggs in the nest or the drawer can change color.</p>
+<h2 id="s4">Setting down and deleting</h2>
+<h3>I want to stop an egg or delete it.</h3>
+<ul>
+<li>Set down: for when it's okay not to go all the way. Choose "Set down" from More (…) on the egg's screen. The egg moves to "Eggs set down" in Abraxas, and the cracks you made stay as they are.</li>
+<li>Delete egg: choose "Delete egg" from the same menu. The egg and all its cracks are deleted, and this can't be undone.</li>
+<li>For an egg in Abraxas, swipe it left and tap "Delete", or use More (…) on its shell screen.</li>
+<li>To delete all your records at once, delete the app.</li>
+</ul>
+<h2 id="s5">Backup and export</h2>
+<h3>I want to back up my records or move them to a new iPhone.</h3>
+<p>Abraxas doesn't upload your records to a server. Backing up and restoring your whole iPhone may bring them along, but a backup file is the surest way.</p>
+<ol>
+<li>In Settings, under "Records", tap "Export backup" to create a single JSON file, and keep it somewhere safe, such as the Files app.</li>
+<li>On your new iPhone, choose that file with "Import backup" under "Records" in Settings.</li>
+</ol>
+<p>Importing replaces your current records with the backup's contents. You'll be asked once more before anything is replaced, but after that it can't be undone. Without a backup file, your records can't be recovered for you.</p>
+<p>A backup file holds only your eggs and cracks. Settings like haptics, sound and notifications need to be chosen again on the new iPhone.</p>
+<h3>I'd like to keep my records as something easy to read.</h3>
+<p>With "Export as Markdown" in Settings, you get all your records as a single document. This file is for reading only and can't be imported back.</p>
+<h2 id="s6">Widgets and shortcuts</h2>
+<h3>How do I use the widgets?</h3>
+<p>Touch and hold an empty area of your Home Screen, tap "Edit", choose "Add Widget", then look for "Abraxas".</p>
+<ul>
+<li>Egg (small): shows one egg and its cracks. Touch and hold the widget and choose "Edit Widget" to pick which egg it shows. If you don't pick one, it shows the first egg in your nest. Tap it to go straight to that egg.</li>
+<li>Nest (medium): shows the eggs in your nest and their next steps.</li>
+<li>Lock Screen: the Egg widget comes in circular, rectangular and inline shapes.</li>
+</ul>
+<p>A widget is a window onto your egg. Cracks can be made only in the app.</p>
+<h3>Can I open it from Control Center or Siri?</h3>
+<p>Add "Open the nest" to Control Center to open the app right away. You can also say to Siri, "Open the nest in Abraxas", or use "Open the nest" and "Show an egg" in the Shortcuts app.</p>
+<h2 id="s7">Notifications</h2>
+<h3>Will I get notifications?</h3>
+<p>Not at first. In Settings, under "Weekly look back", turn on "Ask me once a week" and pick a day and time, and once a week you'll be asked, "Did something move this week?" This is the only notification the app ever sends.</p>
+<p>If it's on but nothing arrives, check that notifications for Abraxas are allowed in your iPhone's Settings app.</p>
+<h2 id="s8">Other questions</h2>
+<h3>I'd like to see the intro again.</h3>
+<p>Tap "Show the intro again" in Settings. You can crack the practice egg again and watch an egg open from inside.</p>
+<h3>Are my records sent anywhere?</h3>
+<p>No. All your records stay on this device. There's no account, no server and no analytics. For details, see the <a href="privacy.html">privacy policy</a>.</p>
+<h2 id="s9">Contact</h2>
+<p>If you have a question or something isn't working, write to <a href="mailto:pyospect@gmail.com">pyospect@gmail.com</a>. Including your iPhone model, iOS version and app version (at the bottom of Settings) makes it quicker to look into.</p>
+</main>
+<footer>
+<nav aria-label="Abraxas pages">
+<a href="support.html">Help</a>
+<a href="privacy.html">Privacy policy</a>
+<a href="../support.html" lang="ko" hreflang="ko">한국어</a>
+</nav>
+<p>© 2026 pyospect</p>
+</footer>
+</body>
+</html>

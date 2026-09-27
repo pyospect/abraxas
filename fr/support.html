@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aide d’Abraxas</title>
+<meta name="description" content="Les questions fréquentes sur Abraxas : fêler un œuf, quand il s’ouvre, le nid et le tiroir, la sauvegarde, les widgets, les notifications.">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #F4F4F4;
+  --surface: #FFFFFF;
+  --text: #181818;
+  --text-2: #545454;
+  --line: #E3E3E3;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0E0E0E;
+    --surface: #181818;
+    --text: #FAFAFA;
+    --text-2: #A1A1A1;
+    --line: #2A2A2A;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Pretendard, -apple-system, sans-serif;
+  font-size: 17px;
+  line-height: 1.75;
+  letter-spacing: -0.005em;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+}
+main { max-width: 680px; margin: 0 auto; padding: 56px 20px 40px; }
+.app { margin: 0 0 6px; font-size: 15px; font-weight: 600; color: var(--text-2); }
+h1 { margin: 0 0 12px; font-size: 30px; line-height: 1.3; font-weight: 700; letter-spacing: -0.02em; }
+h2 { margin: 52px 0 14px; font-size: 21px; line-height: 1.4; font-weight: 700; letter-spacing: -0.015em; }
+h3 { margin: 34px 0 8px; font-size: 17px; line-height: 1.5; font-weight: 700; }
+p, ul, ol { margin: 0 0 16px; }
+ul, ol { padding-left: 1.25em; }
+li { margin: 6px 0; padding-left: 2px; }
+li::marker { color: var(--text-2); }
+a { color: inherit; text-decoration: underline; text-decoration-color: var(--text-2); text-underline-offset: 3px; }
+.meta { color: var(--text-2); font-size: 15px; }
+.lead { font-size: 18px; }
+.card {
+  background: var(--surface);
+  border-radius: 18px;
+  padding: 18px 22px 4px;
+  margin: 0 0 16px;
+}
+.card h2 { margin-top: 4px; font-size: 17px; }
+.toc { background: var(--surface); border-radius: 18px; padding: 16px 22px; margin: 28px 0 0; }
+.toc p { margin: 0 0 6px; font-size: 15px; font-weight: 600; color: var(--text-2); }
+.toc ul { list-style: none; padding: 0; margin: 0; }
+.toc li { margin: 4px 0; padding: 0; }
+.toc a { text-decoration: none; }
+.toc a:hover { text-decoration: underline; }
+footer {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+  border-top: 1px solid var(--line);
+  color: var(--text-2);
+  font-size: 14px;
+}
+footer nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-bottom: 8px; }
+footer p { margin: 0; }
+@media (max-width: 480px) {
+  main { padding-top: 40px; }
+  h1 { font-size: 26px; }
+  h2 { margin-top: 44px; font-size: 20px; }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="app">Abraxas</p>
+<h1>Aide</h1>
+</header>
+<p class="lead">Avec Abraxas, tu crées un œuf pour chaque objectif sans échéance, et tu fêles cet œuf d’un appui long les jours où tu avances d’un pas. Voici les questions les plus fréquentes.</p>
+<nav class="toc" aria-label="Sommaire">
+<p>Sommaire</p>
+<ul>
+<li><a href="#s1">Fêler un œuf</a></li>
+<li><a href="#s2">Les chiffres et l’ouverture</a></li>
+<li><a href="#s3">Le nid et le tiroir</a></li>
+<li><a href="#s4">Déposer et supprimer</a></li>
+<li><a href="#s5">Sauvegarde et export</a></li>
+<li><a href="#s6">Widgets et raccourcis</a></li>
+<li><a href="#s7">Notifications</a></li>
+<li><a href="#s8">Autres questions</a></li>
+<li><a href="#s9">Contact</a></li>
+</ul>
+</nav>
+<h2 id="s1">Fêler un œuf</h2>
+<h3>Pourquoi une seule fêlure par jour ?</h3>
+<p>Il existe une image zen, 啐啄同時 : le poussin picore de l’intérieur, la poule de l’extérieur, au même endroit, et la coquille s’ouvre. Si la poule picore du dehors alors que le poussin ne picore pas, elle risque au contraire de le blesser.</p>
+<p>Dans Abraxas, ce qui picore de l’intérieur, c’est le pas que tu fais vraiment dans ta vie. Ton appui long sur l’œuf, c’est la réponse que tu lui donnes. Une fêlure par jour et par œuf suffit donc.</p>
+<p>Si tu appuies de nouveau sur un œuf déjà fêlé, « Déjà fêlé aujourd’hui » s’affiche, l’œuf frappe doucement deux fois de l’intérieur et la fêlure du jour ressort un instant. Aucune nouvelle fêlure, aucun reproche. La limite d’une fois par jour vaut pour chaque œuf : tu peux fêler les autres œufs du nid le même jour.</p>
+<h3>Quand la journée change-t-elle ?</h3>
+<p>À 4 h du matin. Une fêlure faite tard le soir, même après minuit, compte encore pour la journée qui se termine. L’app suit l’horloge et le fuseau horaire de l’iPhone : en voyage, elle suit l’heure du lieu où tu es.</p>
+<h3>J’ai fêlé un œuf par erreur.</h3>
+<p>Juste après la fêlure, « Annuler » apparaît un moment sous l’œuf, à côté de « L’œuf s’est fêlé ». Touche-le : la fêlure disparaît, et tu peux en refaire une le même jour. La dernière fêlure ne s’annule pas, car l’œuf s’ouvre juste après.</p>
+<h3>Rester appuyé me paraît long.</h3>
+<p>Dans les réglages, sous « Quand tu appuies sur l’œuf », active « Appui court » : un bref appui suffit alors pour fêler. Tu peux aussi y désactiver séparément les vibrations et le son.</p>
+<h2 id="s2">Les chiffres et l’ouverture</h2>
+<h3>Pourquoi aucun chiffre ?</h3>
+<p>Dès qu’on compte les jours ou les pourcentages, les jours de pause ressemblent à des échecs. Un objectif sans échéance se vit sur la durée, et une app qui reproche les pauses devient vite difficile à garder près de soi.</p>
+<p>Abraxas n’affiche donc aucun chiffre. Le chemin parcouru se voit seulement aux fêlures de la coquille. Un œuf que tu n’as pas regardé depuis longtemps ne pâlit pas, et les jours de pause ne laissent aucune trace.</p>
+<h3>Quand l’œuf s’ouvre-t-il ?</h3>
+<p>Quand les fêlures sont assez nombreuses, l’œuf frappe trois fois de lui-même après la dernière et s’ouvre de l’intérieur. Pour l’ouverture, tu n’as rien à faire.</p>
+<p>Le nombre de fêlures nécessaires n’est pas affiché non plus. C’est la taille qui en donne l’idée : une caille, c’est un court récit ; une poule, environ une saison ; une oie, un long voyage. Plus l’œuf est grand, plus il lui faut de fêlures pour s’ouvrir.</p>
+<p>Après l’ouverture, tu peux laisser une ligne en réponse à « Qu’est-ce qui en est sorti ? », ou laisser vide. La coquille ouverte va reposer dans Abraxas, et « Créer l’œuf suivant ici » te permet de continuer avec un nouvel œuf.</p>
+<h2 id="s3">Le nid et le tiroir</h2>
+<h3>Le nid ne prend que trois œufs.</h3>
+<p>Le nid accueille jusqu’à trois œufs. Les autres attendent dans le tiroir, et on ne peut pas fêler un œuf du tiroir.</p>
+<ul>
+<li>Du nid au tiroir : touche un œuf du nid pour ouvrir son écran, puis choisis « Ranger dans le tiroir » dans Plus (…).</li>
+<li>Du tiroir au nid : ouvre « Tiroir » sous le nid, puis balaie l’œuf vers la gauche, ou touche-le et choisis « Placer dans le nid ». C’est possible seulement s’il reste une place dans le nid.</li>
+</ul>
+<h3>Je veux changer la couleur d’un œuf.</h3>
+<p>Dans l’écran de l’œuf, choisis « Couleur de l’œuf » dans Plus (…). Tu as le choix entre blanc, sable, abricot, corail, rose, lavande, ciel, menthe, sauge et encre. Seuls les œufs du nid et du tiroir peuvent changer de couleur.</p>
+<h2 id="s4">Déposer et supprimer</h2>
+<h3>Je veux arrêter ou supprimer un œuf.</h3>
+<ul>
+<li>Déposer : pour quand tu n’as pas besoin d’aller jusqu’au bout. Dans l’écran de l’œuf, choisis « Déposer » dans Plus (…). L’œuf rejoint « Œufs déposés » dans Abraxas, et ses fêlures restent.</li>
+<li>Supprimer l’œuf : choisis « Supprimer l’œuf » dans le même menu. L’œuf et toutes ses fêlures sont supprimés, définitivement.</li>
+<li>Un œuf rangé dans Abraxas se supprime en le balayant vers la gauche puis en touchant « Supprimer », ou depuis Plus (…) dans l’écran de la coquille.</li>
+<li>Pour tout effacer d’un coup, supprime l’app.</li>
+</ul>
+<h2 id="s5">Sauvegarde et export</h2>
+<h3>Je veux sauvegarder mes données ou les transférer sur un nouvel iPhone.</h3>
+<p>Abraxas n’envoie rien sur un serveur. Une sauvegarde puis une restauration complète de l’iPhone peuvent emporter tes données, mais le plus sûr reste le fichier de sauvegarde.</p>
+<ol>
+<li>Dans les réglages, sous « Données », touche « Exporter une sauvegarde » pour créer un fichier JSON, et range-le en lieu sûr, par exemple dans l’app Fichiers.</li>
+<li>Sur le nouvel iPhone, choisis ce fichier avec « Importer une sauvegarde », dans la même section « Données ».</li>
+</ol>
+<p>L’import remplace tes données actuelles par celles de la sauvegarde. L’app te le redemande avant, mais une fois remplacées, elles ne peuvent pas être récupérées. Sans fichier de sauvegarde, personne ne peut retrouver tes données à ta place.</p>
+<p>Le fichier de sauvegarde contient seulement les œufs et les fêlures. Les réglages comme les vibrations, le son et les notifications sont à refaire sur le nouvel iPhone.</p>
+<h3>Je veux garder mes données sous forme de texte lisible.</h3>
+<p>« Exporter en Markdown », dans les réglages, réunit toutes tes données dans un seul document. Ce fichier est fait pour être lu : il ne peut pas être réimporté.</p>
+<h2 id="s6">Widgets et raccourcis</h2>
+<h3>Comment utiliser les widgets ?</h3>
+<p>Maintiens le doigt sur un espace vide de l’écran d’accueil, touche « Modifier », puis « Ajouter un widget », et cherche « Abraxas ».</p>
+<ul>
+<li>Œuf (petite taille) : un œuf et ses fêlures. Maintiens le doigt sur le widget et choisis « Modifier le widget » pour choisir l’œuf affiché. Sans choix, c’est le premier œuf du nid. Touche le widget pour aller directement à cet œuf.</li>
+<li>Nid (taille moyenne) : les œufs du nid et leur prochain pas.</li>
+<li>Écran verrouillé : le widget Œuf existe en forme circulaire, rectangulaire ou sur une ligne.</li>
+</ul>
+<p>Un widget sert à regarder l’œuf. On ne le fêle que dans l’app.</p>
+<h3>Peut-on ouvrir l’app depuis le centre de contrôle ou avec Siri ?</h3>
+<p>Ajoute « Ouvrir le nid » au centre de contrôle pour ouvrir l’app directement. Tu peux aussi dire à Siri « Ouvre le nid dans Abraxas », ou utiliser « Ouvrir le nid » et « Voir un œuf » dans l’app Raccourcis.</p>
+<h2 id="s7">Notifications</h2>
+<h3>Est-ce que l’app envoie des notifications ?</h3>
+<p>Pas au départ. Dans les réglages, sous « Retour sur la semaine », active « Me demander chaque semaine » et choisis un jour et une heure : une fois par semaine, l’app te demandera « Cette semaine, quelque chose a bougé ? » C’est la seule notification que l’app envoie.</p>
+<p>Si elle n’arrive pas alors que l’option est activée, vérifie dans l’app Réglages de l’iPhone que les notifications d’Abraxas sont autorisées.</p>
+<h2 id="s8">Autres questions</h2>
+<h3>Je veux revoir la présentation.</h3>
+<p>Touche « Revoir la présentation » dans les réglages. Tu pourras de nouveau fêler l’œuf d’essai et le voir s’ouvrir de l’intérieur.</p>
+<h3>Mes données sont-elles envoyées quelque part ?</h3>
+<p>Non. Toutes tes données restent sur cet appareil. Ni compte, ni serveur, ni outil d’analyse. Les détails sont dans la <a href="privacy.html">politique de confidentialité</a>.</p>
+<h2 id="s9">Contact</h2>
+<p>Pour une question ou un souci, écris à <a href="mailto:pyospect@gmail.com">pyospect@gmail.com</a>. Indique ton modèle d’iPhone, ta version d’iOS et la version de l’app (tout en bas des réglages) : ça aide à répondre plus vite.</p>
+</main>
+<footer>
+<nav aria-label="Pages d’Abraxas">
+<a href="support.html">Aide</a>
+<a href="privacy.html">Politique de confidentialité</a>
+<a href="../support.html" lang="ko" hreflang="ko">한국어</a>
+</nav>
+<p>© 2026 pyospect</p>
+</footer>
+</body>
+</html>
